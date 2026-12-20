@@ -31,7 +31,6 @@ def run(homepage_url: str) -> int:
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
-            channel="chrome",
             headless=False,
             args=["--disable-blink-features=AutomationControlled"],
         )
